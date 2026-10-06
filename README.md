@@ -1,176 +1,109 @@
 # Jonah Heimann
 
-**Computer Science @ Harvey Mudd • Data Analytics + Full-Stack Builder • Student-Athlete**
+**Computer Science @ Harvey Mudd | Product Builder | Student-Athlete**
 
-I’m a Computer Science student at Harvey Mudd College (Class of 2027) focused on **data analytics**, full-stack product development, and building tools that turn raw information into decisions. I’ve shipped dashboards and scheduling tools, and I’m currently extending a real project from a V1 prototype into a V2 with SQL-backed analytics.
+I'm a Computer Science student at Harvey Mudd College (Class of 2027) who works where product and engineering meet: figuring out what to build, building it, and testing it with the people who use it. I've designed and shipped consumer apps, AI-powered tools, dashboards, and two startup products, and I do most of my work alongside AI tools.
 
-**Languages:** Python, Java, C++, JavaScript, Racket • **Web:** React, Next.js, Tailwind CSS • **Data:** PostgreSQL (learning), SQL (in progress) • **APIs:** Google Sheets API, OpenAI API • **Tools:** Git
+## What I Do
 
----
+- Turn messy problems and scattered information into clear, usable products
+- Prototype fast, put early versions in front of real users, and iterate on what I learn
+- Build with AI, with controlled and reviewable outputs
+- Ship like a real team: branches, PRs, milestone builds, and documented decisions
 
-## 🎯 The Problem I Solve
+## What I'm Looking For
 
-A lot of organizations have the data they need — but it’s scattered, unstructured, and difficult to query. Reporting becomes manual, dashboards become fragile, and insights arrive too late.
+I'm pursuing new-grad **Product Manager** roles, especially on early-stage teams and products where getting the details right matters to the people on the other end.
 
-I build systems that fix that by:
-- Turning messy sources into **clean dashboards** and **role-based views**
-- Designing workflows that keep data **structured, auditable, and updatable**
-- Automating repetitive analysis and writing using **AI**, while keeping outputs controlled
-- Shipping software like a real team: branches, PRs, review-ready commits
+## Experience
 
----
+### Microsoft-Sponsored Clinic Team, Harvey Mudd College
+*September 2026 to Present*
 
-## 🔍 What I’m Looking For
+One of five students on a Microsoft-sponsored senior capstone focused on the reliability, security, and alignment of AI agents.
 
-I’m currently pursuing **data analytics / analytics engineering / data science internships** where I can:
-- Work with real datasets (messy, multi-source, changing)
-- Build dashboards and reporting pipelines that drive decisions
-- Combine analysis + engineering (not just notebooks)
-- Learn fast, iterate with feedback, and ship production-quality work
+### Co-founder and Product Lead, FitBridge Media
+*July 2026 to Present*
 
----
+Run the creator side of a service that matches fitness and wellness creators with brands.
 
-## 🚀 What I’ve Shipped
+- Defined the fit criteria used to match creators to brand briefs
+- Built and run the matching process from sourcing through introductions
+- Building an automated outreach tool to replace manual sourcing
 
-### 🏅 Software Engineer — P-ai at the Claremont Colleges
-**September 2025 – December 2025 • Claremont, CA**
+### Founding Engineer and Product Lead, Vesper
+*July 2026 to Present*
 
-Developed responsive dashboards and scheduling tools for athletes and coaches, collaborating on backend API design and database integration.
+Designing and building a swipe-based matching platform that connects content creators and brands, turning the matching FitBridge does by hand into a product.
 
-**Highlights**
-- Built scalable UI components with **React + Next.js**
-- Collaborated on API/data integration using **Spring Boot + PostgreSQL**
-- Implemented real-time updates and clean end-to-end data flow
+- Own the user-facing product and UI end to end
+- Building creator and brand profiles that power structured discovery and matching
 
----
+### Innovation and Emerging Products Intern, National Basketball Association (NBA)
+*June to August 2026*
 
-### 🗓️ TeamSync — Scheduling Platform (Claremont Colleges P-ai)
-**August 2025 – Present**
+Worked on product design and development for emerging fan-facing technology, including usability testing and rapid iteration with leadership.
 
-Collaborating on a scheduling platform that integrates academic course catalogs with athletic practice schedules to detect conflicts and streamline planning.
+### CS DevOps Engineer, Harvey Mudd College Computer Science Department
+*December 2025 to May 2026*
 
-**What I’m building**
-- Responsive calendar UI, course search/filters, role-based dashboards
-- Frontend development in **React / Next.js**
-- Iteration with real stakeholders (athletes/coaches/admins)
+- Built a web platform centralizing student resources and department information for 220 students
+- Ran deployment, version control, and environment workflows in weekly testable builds
 
----
+### Software Engineer Intern, Agency Intelligence: BlueDevils Digest
+*June to November 2025*
 
-### 🏀 BlueDevils Digest — AI-Powered Sports Recap Dashboard (V1)
-**Summer 2025**
+Built an AI-powered recap dashboard that turns raw Duke basketball game data into publish-ready content.
 
-Built a full-stack dashboard that uses Google Sheets as a live backend for Duke basketball game data, and generates structured content automatically.
+- Next.js, TypeScript, and Tailwind CSS, deployed on Vercel
+- Google Sheets API as a live read/write datastore
+- OpenAI API generating structured game recaps, social posts, and hashtags
+- Secure server-side actions writing outputs back to the data source
+- V2 in progress: SQL-backed data layer, analytics, filters, and an updated UI, built through milestone branches and PRs
 
-**Highlights**
-- **Next.js + TypeScript + Tailwind CSS**
-- **Google Sheets API** as the live datastore (read/write)
-- **OpenAI API** to generate structured:
-  - game recaps
-  - tweets
-  - hashtags
-- Secure server-side actions to write outputs back to the data source
+### TeamSync, Claremont Colleges P-ai
+*August to December 2025*
 
----
+Built a scheduling platform that reconciles academic course catalogs with athletic practice schedules to surface conflicts.
 
-## 🧪 In Progress: BlueDevils Digest (V2 Extension Track)
+- Calendar UI, course search and filters, and dashboards for athletes and coaches
+- Built in React and Next.js, with API and data integration using Spring Boot and PostgreSQL
+- Iterated with real stakeholders: athletes, coaches, and administrators
 
-I’m currently building a **V2** of BlueDevils Digest that keeps V1 intact and adds modern UI, filters, SQL, analytics, and improved AI narrative generation.
+## Other Work
 
-**What makes this a real engineering project**
-- V1 stays untouched as the original shipped build
-- V2 lives in separate folders and is developed incrementally via milestone branches + PRs
-- Each milestone is reviewable, testable, and documented like a production workflow
+### Sportfolio
+*Co-founder and Full-Stack Developer*
 
-**V2 areas I’m actively working in**
-- `app/dashboard_v2/` (new dashboard UI)
-- `lib/metrics/` (analytics + computed values)
-- `lib/filters/` (filter logic + state)
-- `lib/db/` + `prisma/` (SQL-backed data layer)
-- `scripts/syncSheetsToDb.ts` (pipeline: Sheets → DB)
+A fantasy platform for trading athletes like stocks, with pricing algorithms combining performance and engagement metrics.
 
-### 🗄️ Phase 2 Focus: Migrating from Google Sheets → SQL (In Progress)
-V1 used Google Sheets as the “source of truth.” V2 upgrades the data layer so the dashboard can support:
-- More flexible querying for analytics
-- Cleaner derived metrics
-- A foundation for repeatable reporting as the dataset grows
+### Teaching Assistant, Data Structures and Algorithms, Harvey Mudd College
+*August 2025 to May 2026*
 
----
+Tutored and graded roughly 50 students, giving feedback on correctness, efficiency, documentation, and problem-solving approach.
 
-## 📈 Other Work
+## Skills
 
-### 📈 Sportfolio — Trade Athletes Like Stocks
-**Co-founder & Full-Stack Developer • August 2024 – Present**
+- **Product:** User research, usability testing, rapid prototyping, roadmapping, requirements definition, Agile/Scrum, stakeholder management, cross-functional communication
+- **AI and Data:** Claude Code, Amazon Bedrock (AWS), OpenAI API, SQL, Pandas, Matplotlib, Supabase, Google Sheets API, Excel
+- **Languages:** Python, Java, C++, TypeScript, JavaScript
+- **Web and Infrastructure:** React, Next.js, Node.js, Tailwind CSS, Vercel, Docker, Git
 
-Designing and developing a fantasy platform for trading athletes like stocks.
+## Education
 
-- Built pricing algorithms combining performance + engagement metrics
-- Focused on dynamic, market-style valuations that update over time
+**Harvey Mudd College**, B.S. Computer Science (Expected Spring 2027)
 
-### 🧠 Grutor (Grader + Tutor)
-**August 2025 – Present**
+Relevant coursework: Data Structures and Program Development, Computer Systems, Algorithms, Probability and Statistics, Human Centered Computing Methods, Programming Languages
 
-Tutoring and grading for data structures and algorithms.
+## Leadership and Community
 
-- Tutoring ~50 students individually and in groups
-- Feedback on syntax, efficiency, documentation, and problem-solving approach
+- **Athletics:** Four-year guard/forward, NCAA D3 Claremont-Mudd-Scripps men's basketball (2023 to Present)
+- **Computer Science Student Advisory Board,** Harvey Mudd College (2026 to Present)
+- **Co-founder and President, Youth Advisory Board, Kindcore** (2020 to 2026): youth initiative encouraging acts of kindness in local communities
+- **Founding Member, Coast to Coast for Compassion:** helped raise $61,000+ for the Institute for Humane Education and Farm Sanctuary through 100+ mile hikes
 
----
+## Connect
 
-## 🛠️ Technical Stack
-
-### 💻 Languages
-- Python, Java, C++, JavaScript, Racket
-- HTML, CSS
-- **SQL (in progress)**
-
-### ⚛️ Frameworks & Libraries
-- React, Next.js
-- Tailwind CSS
-
-### 🗄️ Data / Backend
-- PostgreSQL (learning through V2 migration work)
-- Spring Boot (collaborative work)
-- Google Sheets API (V1 datastore + sync source)
-
-### 🔌 APIs & Tools
-- OpenAI API
-- Git
-
----
-
-## 🎓 Education
-
-**Harvey Mudd College** — B.S. Computer Science (Expected Spring 2027)  
-Relevant coursework:
-- Intro to CS (FS23)
-- Principles of CS (FS24)
-- Data Structures & Program Development (SS25)
-- Computability & Logic (SS25)
-- Computational Practices/Projects/People (FS25)
-- Computer Systems (FS25)
-
-**The Pennington School** — GPA: 4.1 weighted • ACT: 36 composite (2019–2023)  
-**The Island School (Eleuthera, Bahamas)** — Sustainability / Leadership / Conservation (Feb–May 2021)
-
----
-
-## 🏀 Leadership / Community
-
-### kindcore — Princeton, NJ
-**Co-founder & President of Youth Board • September 2020 – Present**
-- Built youth engagement initiative focused on acts of kindness
-- Led weekly strategy sessions across outreach, social, and internships
-- Advised on internship program structure and growth
-
-### Coast to Coast for Compassion (Europe)
-**Founding Member • September 2014 – Present**
-- Helped raise **$61,000+** for Institute for Humane Education and Farm Sanctuary
-- Organized sponsors/outreach supporting multiple 100+ mile hikes
-
----
-
-## 🔗 Connect
-
-**Email:** jonahdheimann@gmail.com  
-**LinkedIn:** https://www.linkedin.com/in/jonah-heimann  
-**GitHub:** https://github.com/jheimann05
+- Email: jonahdheimann@gmail.com
+- LinkedIn: https://www.linkedin.com/in/jonah-heimann
+- GitHub: https://github.com/jheimann05
